@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #333;
+    text-align: center;
+}
+
+/* Topo verde */
+.header {
+    background: #0f5132;
+    padding: 20px 0;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Imagem principal */
+.main-image {
+    position:relative;
+    top: 10px;
+    width: 85%;
+    max-width: 450px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-image:hover {
+    transform: scale(1.04);
+}
+
+/* Botão */
+.btn {
+    background: #0f7b45;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0c5f36;
+    transform: scale(1.05);
+}
+
+/* Selos */
+.seals {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.seal-img {
+    width: 350px;
+}
+
+.fundo {
+    background-color: #333;
+}
+/* Rodapé */
+.footer {
+    margin: 40px 0 10px 0;
+    font-size: 12px;
+    color: #aeabab;
+    padding: 15px;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .header { font-size: 26px; }
+    .btn { font-size: 18px; }
+    .seal-img { width: 65px; }
+}
+
+
+
+
+/* Animação de pulsar */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+/* Aplicar a animação no botão */
+.btn {
+    background: #0f7b45;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+    
+    /* ANIMAÇÃO AQUI */
+    animation: pulse 1.4s infinite ease-in-out;
+}
