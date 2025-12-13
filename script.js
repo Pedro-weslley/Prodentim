@@ -1,3 +1,4 @@
 function goToOffer() {
-    window.location.href = "https://prodentim24.com/text.php#aff=PedroWeslley"; 
+    window.location.href = "https://prodentim24.com/text.php#aff=ROSE1000"; 
 }
+
